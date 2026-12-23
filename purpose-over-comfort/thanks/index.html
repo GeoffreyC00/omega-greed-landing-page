@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Purpose Over Comfort — OmegaGreed</title>
+    <title>Open your files — Purpose Over Comfort</title>
     <meta
       name="description"
-      content="Thank-you page for the Purpose Over Comfort guide and workbook."
+      content="Open the Purpose Over Comfort ZIP from the SamCart order summary or receipt email."
     />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="origin" />
@@ -20,24 +20,21 @@
     <style>
       :root {
         --bg: #070707;
-        --text: #f7f7f5;
-        --muted: #c9c9c4;
-        --label: #f07171;
-        --line: rgba(255, 255, 255, 0.16);
+        --cream: #f3eee4;
+        --ink: #161411;
+        --muted: #5c564c;
         --red: #c41e1e;
-        --max: 1080px;
+        --max: 920px;
       }
 
-      * {
-        box-sizing: border-box;
-      }
+      * { box-sizing: border-box; }
 
       body {
         margin: 0;
         font-family: Inter, system-ui, sans-serif;
         background: var(--bg);
-        color: var(--text);
-        line-height: 1.6;
+        color: #f7f7f5;
+        line-height: 1.45;
       }
 
       img {
@@ -46,9 +43,7 @@
         height: auto;
       }
 
-      a {
-        color: inherit;
-      }
+      a { color: inherit; }
 
       .wrap {
         width: min(var(--max), calc(100% - 32px));
@@ -56,38 +51,38 @@
       }
 
       .site-header {
-        border-bottom: 1px solid var(--line);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.16);
       }
 
       .site-header .wrap {
         display: flex;
         align-items: center;
         justify-content: space-between;
-        min-height: 72px;
+        min-height: 64px;
       }
 
       .logo img {
-        height: 44px;
+        height: 36px;
         width: auto;
       }
 
       .header-mark {
-        color: var(--muted);
-        font-size: 0.72rem;
+        color: #c9c9c4;
+        font-size: 0.68rem;
         font-weight: 700;
-        letter-spacing: 0.14em;
+        letter-spacing: 0.16em;
         text-transform: uppercase;
         text-decoration: none;
       }
 
-      main {
-        padding: 48px 0 72px;
+      .hero {
+        padding: 36px 0 28px;
       }
 
       .eyebrow {
         margin: 0 0 10px;
-        color: var(--label);
-        font-size: 0.75rem;
+        color: var(--red);
+        font-size: 0.68rem;
         font-weight: 700;
         letter-spacing: 0.18em;
         text-transform: uppercase;
@@ -95,37 +90,62 @@
 
       h1 {
         margin: 0;
+        max-width: 8ch;
         font-family: "Bebas Neue", sans-serif;
-        font-size: clamp(2.05rem, 10vw, 4.4rem);
+        font-size: clamp(4.2rem, 16vw, 8.4rem);
         font-weight: 400;
-        letter-spacing: 0.02em;
-        line-height: 0.94;
+        letter-spacing: -0.01em;
+        line-height: 0.8;
         text-transform: uppercase;
-        max-width: 12ch;
       }
 
-      p {
-        max-width: 38rem;
-        color: var(--muted);
-        font-size: 1.05rem;
-      }
-
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 48px;
-        margin-top: 12px;
-        border: 1px solid var(--red);
-        border-radius: 999px;
-        padding: 12px 22px;
-        background: var(--red);
-        color: #fff;
+      .hero-meta {
+        margin: 16px 0 0;
+        max-width: 28rem;
+        color: #c9c9c4;
         font-size: 0.82rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-decoration: none;
+      }
+
+      .cream {
+        background: var(--cream);
+        color: var(--ink);
+        padding: 48px 0 64px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-family: "Bebas Neue", sans-serif;
+        font-size: clamp(2.4rem, 8vw, 4.4rem);
+        font-weight: 400;
+        line-height: 0.88;
         text-transform: uppercase;
+      }
+
+      p, li {
+        max-width: 36rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      ol {
+        margin: 22px 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 16px;
+      }
+
+      li strong {
+        display: block;
+        color: var(--ink);
+        font-size: 0.95rem;
+      }
+
+      .text-link {
+        display: inline-block;
+        margin-top: 22px;
+        color: var(--ink);
+        font-size: 0.82rem;
       }
     </style>
   </head>
@@ -138,26 +158,53 @@
         <a class="header-mark" href="https://www.omegagreed.com/">OmegaGreed</a>
       </div>
     </header>
-    <main>
+
+    <section class="hero">
       <div class="wrap">
         <p class="eyebrow">Purpose Over Comfort</p>
-        <h1>Thank you.</h1>
-        <p>
-          If checkout is complete, SamCart delivers the guide and workbook.
-          Start with the guide, then complete the matching workbook exercise.
+        <h1>Need the files?</h1>
+        <p class="hero-meta">
+          SamCart delivers the ZIP on its order summary and in the receipt email.
         </p>
-        <p>
-          Future updates to these files are included with the purchase. Private
-          mentorship is a separate offer.
-        </p>
-        <a class="btn" href="../">Back to Purpose Over Comfort</a>
       </div>
-    </main>
+    </section>
+
+    <section class="cream">
+      <div class="wrap">
+        <h2>Open the ZIP.</h2>
+        <p>
+          This page cannot confirm a payment. Use the SamCart order summary or
+          the receipt email to download the ZIP with both PDFs.
+        </p>
+        <ol>
+          <li>
+            <strong>1. Open the SamCart order summary or receipt email</strong>
+            After checkout, SamCart shows the download on its order summary and sends the same download in the receipt email.
+          </li>
+          <li>
+            <strong>2. Save the ZIP</strong>
+            The ZIP contains the guide and the workbook. Keep both PDFs.
+          </li>
+          <li>
+            <strong>3. Open the guide first</strong>
+            Read a chapter, then complete the matching workbook exercise and save your answers.
+          </li>
+        </ol>
+        <p>
+          If the download is missing, check the inbox for the email used at
+          checkout, including spam. Contact
+          <a href="mailto:geoffreyrcrawford@gmail.com">geoffreyrcrawford@gmail.com</a>
+          if you still cannot open the files.
+        </p>
+        <a class="text-link" href="../">Back to Purpose Over Comfort</a>
+      </div>
+    </section>
+
     <script>
       (function () {
-        // Set this to the same Plausible site domain used on the sales page.
-        // Leave empty until that site exists. A visit here is not proof of
-        // payment by itself. Count confirmed orders in SamCart.
+        // A URL order ID is not payment verification. Do not treat it as a
+        // completed order, and do not send a Purchase event from this page.
+        // Set PLAUSIBLE_DOMAIN only after the Plausible site exists.
         var PLAUSIBLE_DOMAIN = "";
         if (!PLAUSIBLE_DOMAIN) return;
         window.plausible =
@@ -173,7 +220,6 @@
           window.plausible("pageview", {
             u: location.origin + location.pathname,
           });
-          window.plausible("Purchase");
         };
         document.head.appendChild(script);
       })();
