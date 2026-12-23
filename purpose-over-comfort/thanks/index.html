@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Purpose Over Comfort — OmegaGreed</title>
+    <meta
+      name="description"
+      content="Thank-you page for the Purpose Over Comfort guide and workbook."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="origin" />
+    <link rel="canonical" href="https://join.omegagreed.com/purpose-over-comfort/thanks/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070707;
+        --text: #f7f7f5;
+        --muted: #c9c9c4;
+        --label: #f07171;
+        --line: rgba(255, 255, 255, 0.16);
+        --red: #c41e1e;
+        --max: 1080px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .wrap {
+        width: min(var(--max), calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .site-header {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .site-header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 72px;
+      }
+
+      .logo img {
+        height: 44px;
+        width: auto;
+      }
+
+      .header-mark {
+        color: var(--muted);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        text-decoration: none;
+      }
+
+      main {
+        padding: 48px 0 72px;
+      }
+
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--label);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: "Bebas Neue", sans-serif;
+        font-size: clamp(2.05rem, 10vw, 4.4rem);
+        font-weight: 400;
+        letter-spacing: 0.02em;
+        line-height: 0.94;
+        text-transform: uppercase;
+        max-width: 12ch;
+      }
+
+      p {
+        max-width: 38rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        margin-top: 12px;
+        border: 1px solid var(--red);
+        border-radius: 999px;
+        padding: 12px 22px;
+        background: var(--red);
+        color: #fff;
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="logo" href="https://www.omegagreed.com/">
+          <img src="../../assets/logo.png" alt="OmegaGreed" />
+        </a>
+        <a class="header-mark" href="https://www.omegagreed.com/">OmegaGreed</a>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <p class="eyebrow">Purpose Over Comfort</p>
+        <h1>Thank you.</h1>
+        <p>
+          If checkout is complete, SamCart delivers the guide and workbook.
+          Start with the guide, then complete the matching workbook exercise.
+        </p>
+        <p>
+          Future updates to these files are included with the purchase. Private
+          mentorship is a separate offer.
+        </p>
+        <a class="btn" href="../">Back to Purpose Over Comfort</a>
+      </div>
+    </main>
+    <script>
+      (function () {
+        // Set this to the same Plausible site domain used on the sales page.
+        // Leave empty until that site exists. A visit here is not proof of
+        // payment by itself. Count confirmed orders in SamCart.
+        var PLAUSIBLE_DOMAIN = "";
+        if (!PLAUSIBLE_DOMAIN) return;
+        window.plausible =
+          window.plausible ||
+          function () {
+            (window.plausible.q = window.plausible.q || []).push(arguments);
+          };
+        var script = document.createElement("script");
+        script.defer = true;
+        script.dataset.domain = PLAUSIBLE_DOMAIN;
+        script.src = "https://plausible.io/js/script.manual.js";
+        script.onload = function () {
+          window.plausible("pageview", {
+            u: location.origin + location.pathname,
+          });
+          window.plausible("Purchase");
+        };
+        document.head.appendChild(script);
+      })();
+    </script>
+  </body>
+</html>

@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Purpose Over Comfort — OmegaGreed</title>
+    <title>Purpose Over Comfort: Your Next Move — OmegaGreed</title>
     <meta
       name="description"
-      content="Purpose Over Comfort is four weeks of private, paid mentorship with Geoffrey R. Crawford. Apply to talk through the thing you keep putting off. Pricing is discussed personally before enrollment."
+      content="Purpose Over Comfort is a 10-page guide and 22-page workbook for choosing one goal and planning the next 30 days. $39 one time, including future updates to these files."
     />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="origin" />
@@ -214,6 +214,16 @@
         opacity: 0.72;
       }
 
+      .btn-secondary {
+        border: 1px solid var(--line-strong);
+        background: transparent;
+        color: var(--text);
+      }
+
+      .btn-secondary:hover {
+        border-color: #fff;
+      }
+
       .btn:focus,
       a:focus-visible {
         outline: 2px solid #fff;
@@ -225,25 +235,39 @@
         gap: 22px;
       }
 
-      .hero-photo {
+      .hero-photo,
+      .product-cover {
         margin: 0;
       }
 
-      .hero-photo img {
+      .product-cover img,
+      .preview-card img {
         width: 100%;
         height: auto;
-        aspect-ratio: 1600 / 1067;
-        object-fit: cover;
-        object-position: center 42%;
         border: 1px solid var(--line);
         border-radius: 18px;
+        background: #111;
       }
 
-      #apply {
+      .product-cover figcaption,
+      .preview-card figcaption,
+      .work-photo figcaption,
+      .bio-figure figcaption {
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 0.85rem;
+        line-height: 1.45;
+      }
+
+      #buy,
+      #apply,
+      #preview,
+      #contents {
         scroll-margin-top: 88px;
       }
 
-      .hero-status {
+      .hero-status,
+      .checkout-status {
         margin: 18px 0 0;
         color: var(--text);
         font-size: 0.95rem;
@@ -251,56 +275,17 @@
       }
 
       .hero-actions {
-        margin-top: 12px;
-      }
-
-      .example-plan {
-        margin-top: 28px;
-        border: 1px solid var(--line);
-        border-radius: 18px;
-        background: var(--surface);
-        padding: 20px 18px 22px;
-      }
-
-      .example-plan h3 {
-        margin: 8px 0 0;
-        font-family: Inter, system-ui, sans-serif;
-        font-size: clamp(1.35rem, 3vw, 1.7rem);
-        font-weight: 700;
-        letter-spacing: 0;
-        line-height: 1.25;
-        text-transform: none;
-      }
-
-      .example-note {
-        margin: 8px 0 0;
-        color: var(--muted);
-        font-size: 0.95rem;
-      }
-
-      .example-grid {
-        display: grid;
-        gap: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
         margin-top: 16px;
       }
 
-      .example-grid p {
-        margin: 0;
-        border-top: 1px solid var(--line);
-        padding-top: 12px;
-        color: var(--text);
-        font-size: 1.05rem;
-        line-height: 1.45;
-      }
-
-      .example-grid strong {
-        display: block;
-        margin-bottom: 4px;
+      .secondary-link {
+        display: inline-block;
+        margin-top: 14px;
         color: var(--muted);
-        font-size: 0.75rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
+        font-size: 0.95rem;
       }
 
       .section {
@@ -326,7 +311,10 @@
         margin-top: 14px;
       }
 
-      .examples {
+      .examples,
+      .contents-list,
+      .preview-grid,
+      .faq-list {
         display: grid;
         gap: 12px;
         margin: 22px 0 0;
@@ -335,7 +323,10 @@
       }
 
       .examples li,
-      .step {
+      .step,
+      .contents-list li,
+      .faq-list li,
+      .buy-card {
         border: 1px solid var(--line);
         border-radius: 16px;
         background: var(--surface);
@@ -343,7 +334,9 @@
       }
 
       .examples strong,
-      .step h3 {
+      .step h3,
+      .contents-list strong,
+      .faq-list strong {
         display: block;
         margin: 0 0 6px;
         font-family: Inter, system-ui, sans-serif;
@@ -355,7 +348,9 @@
       }
 
       .examples span,
-      .step p {
+      .step p,
+      .contents-list span,
+      .faq-list span {
         color: var(--muted);
         font-size: 0.95rem;
       }
@@ -364,43 +359,23 @@
         margin: 0;
       }
 
-      .together-layout {
-        display: grid;
-        gap: 18px;
-      }
-
-      .work-photo {
-        margin: 0;
-      }
-
-      .work-photo img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1600 / 902;
-        object-fit: cover;
-        border: 1px solid var(--line);
-        border-radius: 18px;
-      }
-
-      .work-photo figcaption {
-        margin-top: 8px;
-        color: var(--muted);
-        font-size: 0.85rem;
-        line-height: 1.45;
-      }
-
       .steps {
         display: grid;
         gap: 12px;
-        margin-top: 4px;
+        margin-top: 22px;
       }
 
       .step-num {
+        margin: 0 0 8px;
         color: var(--label);
         font-size: 0.72rem;
         font-weight: 700;
         letter-spacing: 0.14em;
         text-transform: uppercase;
+      }
+
+      .preview-card {
+        margin: 0;
       }
 
       .bio {
@@ -417,11 +392,6 @@
         border: 1px solid var(--line);
         border-radius: 18px;
         object-fit: cover;
-      }
-
-      .bio-figure img.lead {
-        aspect-ratio: 3 / 2;
-        object-position: center 40%;
       }
 
       .bio-figure img.portrait {
@@ -443,11 +413,9 @@
         margin-top: 22px;
       }
 
-      .bio-figure figcaption {
-        margin-top: 8px;
-        color: var(--muted);
-        font-size: 0.85rem;
-        line-height: 1.45;
+      .buy-card {
+        margin-top: 22px;
+        padding: 22px 18px 20px;
       }
 
       .offer-price {
@@ -600,7 +568,7 @@
         color: #fff;
       }
 
-      .sticky-apply {
+      .sticky-buy {
         position: fixed;
         z-index: 30;
         left: 12px;
@@ -618,12 +586,10 @@
       }
 
       @media (min-width: 800px) {
-        .sticky-apply {
+        .sticky-buy {
           display: none !important;
         }
-      }
 
-      @media (min-width: 800px) {
         .wrap {
           width: min(var(--max), calc(100% - 48px));
         }
@@ -633,55 +599,20 @@
         }
 
         .hero-layout {
-          grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+          grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.78fr);
           gap: 36px;
           align-items: center;
         }
 
-        .hero-copy {
-          max-width: none;
-        }
-
-        .hero-photo {
-          order: 2;
-        }
-
         .examples,
-        .example-grid {
+        .steps,
+        .preview-grid,
+        .faq-list {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .contents-list {
           grid-template-columns: repeat(3, 1fr);
-        }
-
-        .together-layout {
-          grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-          grid-template-areas:
-            "copy photo"
-            "steps steps"
-            "example example";
-          column-gap: 36px;
-          row-gap: 22px;
-          align-items: center;
-        }
-
-        .together-copy {
-          grid-area: copy;
-        }
-
-        .work-photo {
-          grid-area: photo;
-        }
-
-        .together-layout .steps {
-          grid-area: steps;
-          grid-template-columns: 1fr 1fr;
-          margin-top: 8px;
-        }
-
-        .together-layout .example-plan {
-          grid-area: example;
-        }
-
-        .example-grid {
-          gap: 18px;
         }
 
         .bio {
@@ -694,7 +625,8 @@
           order: 2;
         }
 
-        .form-card {
+        .form-card,
+        .buy-card {
           padding: 28px;
         }
       }
@@ -717,32 +649,40 @@
             <p class="eyebrow">Purpose Over Comfort</p>
             <h1>What’s the thing you keep saying you’ll do someday?</h1>
             <p class="lede">
-              Work with me one-on-one to turn a goal you keep putting off into
-              an actionable plan. Over four weeks, we’ll choose your next
-              milestone, map out the steps, and check in as you move forward.
+              Your Next Move is a 10-page guide and a 22-page workbook. Choose
+              one goal, look at the real work and the risks, and leave with a
+              dated next step for the next 30 days.
             </p>
-            <p class="offer-note">
-              Paid, private mentorship. Applying is free. Pricing is discussed
-              before enrollment.
+            <p class="offer-note">$39 one time. Future updates to these files are included.</p>
+            <ul class="price-row">
+              <li><strong>Guide</strong> 10 pages</li>
+              <li><strong>Workbook</strong> 22 pages</li>
+              <li><strong>Price</strong> $39</li>
+            </ul>
+            <p class="checkout-status" id="hero-checkout-status">
+              Checkout is not connected yet. Orders cannot be accepted until the
+              SamCart link is added.
             </p>
-            <p class="hero-status" id="hero-status">Applications opening soon</p>
             <div class="hero-actions">
               <a
-                class="btn btn-primary"
+                class="btn btn-primary checkout-cta"
                 id="hero-cta"
-                href="#apply"
-                data-track="apply-click"
-                >Apply for private mentorship</a
+                href="#buy"
+                data-track="checkout-click"
+                >Get the guide and workbook</a
               >
+              <a class="btn btn-secondary" href="#preview">See the pages</a>
             </div>
+            <a class="secondary-link" href="#apply">Private mentorship is a separate offer.</a>
           </div>
-          <figure class="hero-photo">
+          <figure class="product-cover">
             <img
-              src="../assets/purpose-over-comfort-hero-conversation.webp"
-              alt="Geoffrey Crawford listening to a man in a red jacket during a conversation at a table."
-              width="1600"
-              height="1067"
+              src="../assets/purpose-over-comfort-guide-cover.webp"
+              alt="Cover of the Purpose Over Comfort guide, Your Next Move, by Geoffrey R. Crawford."
+              width="900"
+              height="1350"
             />
+            <figcaption>The actual guide cover.</figcaption>
           </figure>
         </div>
       </section>
@@ -750,113 +690,170 @@
       <section class="section" id="who">
         <div class="wrap">
           <p class="eyebrow">Who this is for</p>
-          <h2>You have a dream you keep putting off.</h2>
+          <h2>You have a goal you keep putting off.</h2>
           <p class="section-lead">
-            You don’t need every step figured out. Bring the thing you want to
-            do, build, or become. I’m looking for people who are ready to make
-            time for it and take action. I’m taking on a few people at a time so
-            I can work closely with each person.
+            Use this if you want to choose one current priority and make a plan
+            you can act on. The goal can be a career step, a creative project, a
+            skill, a move, or another personal change. Your goal stays at the
+            center.
           </p>
           <ul class="examples">
             <li>
               <strong>Create something</strong>
-              <span>Start the book, launch a project, or develop a business idea.</span>
+              <span>Start the book, make a first video, or develop a project idea.</span>
             </li>
             <li>
               <strong>Take a career step</strong>
-              <span>Pursue a job, explore a new direction, or prepare for a move.</span>
+              <span>Check the requirements, talk with someone in the work, or prepare for a move.</span>
             </li>
             <li>
               <strong>Make a personal change</strong>
-              <span>Build confidence, learn a skill, or work toward a goal you’ve kept postponing.</span>
+              <span>Learn a skill, try a small version of the goal, or decide whether it still fits.</span>
             </li>
           </ul>
           <p class="section-note">
-            Learning to ride a motorcycle is one everyday example. If a goal
-            involves a relationship, the work is about clarifying your own
-            priorities and decisions.
+            A 30-day milestone can be a finished piece of work, a small trial, or
+            a better-informed decision. A large life change can take much longer.
           </p>
         </div>
       </section>
 
-      <section class="section" id="included" style="padding-top: 0">
-        <div class="wrap together-layout">
-          <div class="together-copy">
-            <p class="eyebrow">Four weeks</p>
-            <h2>What we do together</h2>
-            <p class="section-lead">
-              Bring the goal you keep coming back to—even if you don’t know where
-              to start. Together, we’ll talk through what you want, what’s getting
-              in the way, and what moving forward could look like.
-            </p>
-            <p class="section-lead">
-              Then we’ll choose a meaningful milestone for your next four weeks,
-              build an actionable plan around your real life, and check in each
-              week as you put it into practice.
-            </p>
+      <section class="section" id="contents" style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">What you get</p>
+          <h2>Read a chapter. Complete the matching exercise.</h2>
+          <p class="section-lead">
+            Start with the guide. After each chapter, complete the matching
+            workbook exercise and save your answers. The workbook is fillable.
+            You can also print the pages and write by hand.
+          </p>
+          <ol class="contents-list">
+            <li>
+              <strong>01 Name what you want</strong>
+              <span>Write one goal and why it matters to you. Workbook exercise 1.</span>
+            </li>
+            <li>
+              <strong>02 Look at the real work</strong>
+              <span>Choose a small way to experience or investigate it. Skip the business or personal question that does not apply.</span>
+            </li>
+            <li>
+              <strong>03 Check the risks</strong>
+              <span>Separate fear, facts, and assumptions. Write three questions, each with a source, an action, and a date.</span>
+            </li>
+            <li>
+              <strong>04 Use what you already bring</strong>
+              <span>Connect a skill you already have to the next task, then keep learning notes.</span>
+            </li>
+            <li>
+              <strong>05 Work backward from a date</strong>
+              <span>Choose a 30-day milestone, plan four weeks, and schedule the first action.</span>
+            </li>
+            <li>
+              <strong>06 Review and choose again</strong>
+              <span>Each week has a take-stock page and a next-step page. The month ends with a review.</span>
+            </li>
+          </ol>
+          <p class="section-note">
+            Workbook pages 19–20 show a fictional career plan. Pages 21–22 follow
+            a fictional personal goal, making a first video, through all six
+            exercises. Those examples are illustrations, not client results.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="preview" style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">Product previews</p>
+          <h2>These are pages from the files.</h2>
+          <p class="section-lead">
+            The images below are taken from the revised guide and workbook. The
+            full files are delivered after purchase.
+          </p>
+          <div class="preview-grid">
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-guide-route.webp"
+                alt="Guide contents page listing six chapters, from naming the goal to reviewing and choosing again."
+                width="900"
+                height="1350"
+              />
+              <figcaption>Guide page 3. The six-chapter route.</figcaption>
+            </figure>
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-workbook-exercise.webp"
+                alt="Workbook exercise 1, Name your next move, with blank writing fields."
+                width="1000"
+                height="1294"
+              />
+              <figcaption>Workbook page 2. Exercise 1, name your next move.</figcaption>
+            </figure>
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-workbook-risks.webp"
+                alt="Workbook exercise 3 with separate rows for three questions, sources, actions, and dates."
+                width="1000"
+                height="1294"
+              />
+              <figcaption>Workbook page 4. Three risk questions, each with its own row.</figcaption>
+            </figure>
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-workbook-review.webp"
+                alt="Workbook week 1 take-stock page with writing fields for the review date, plan, results, and lessons."
+                width="1000"
+                height="1294"
+              />
+              <figcaption>Workbook page 10. Week 1, take stock.</figcaption>
+            </figure>
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-example-career.webp"
+                alt="Filled fictional career example with a January 5, 2027 start and a February 4, 2027 target date."
+                width="1000"
+                height="1294"
+              />
+              <figcaption>Workbook page 19. Fictional career example.</figcaption>
+            </figure>
+            <figure class="preview-card">
+              <img
+                src="../assets/purpose-over-comfort-example-personal.webp"
+                alt="Filled fictional example of making a first video, covering the first three exercises."
+                width="1000"
+                height="1294"
+              />
+              <figcaption>Workbook page 21. Fictional personal example.</figcaption>
+            </figure>
           </div>
-          <figure class="work-photo">
-            <img
-              src="../assets/purpose-over-comfort-ideas.webp"
-              alt="Geoffrey Crawford gesturing as he talks through an idea with a woman across the table."
-              width="1600"
-              height="902"
-            />
-            <figcaption>Working through ideas together.</figcaption>
-          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="how" style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">How to use it</p>
+          <h2>Finish with a dated next step.</h2>
           <div class="steps">
             <article class="step">
-              <p class="step-num">Kickoff</p>
-              <h3>One private 60-minute kickoff call</h3>
-              <p>
-                We talk through the bigger goal and choose one milestone for
-                these four weeks.
-              </p>
+              <p class="step-num">Start</p>
+              <h3>Open the guide first</h3>
+              <p>Read a chapter, then complete the matching workbook exercise.</p>
             </article>
             <article class="step">
-              <p class="step-num">Game plan</p>
-              <h3>A personalized one-page action plan</h3>
-              <p>
-                After the kickoff, you get weekly actions built around your real
-                schedule.
-              </p>
+              <p class="step-num">Save</p>
+              <h3>Keep a working copy</h3>
+              <p>Type into a PDF reader that supports forms, then save, close, and reopen the file.</p>
             </article>
             <article class="step">
-              <p class="step-num">Check-ins</p>
-              <h3>Three private 20-minute check-ins</h3>
-              <p>
-                In weeks 2, 3, and 4 we look at what you did, what got in the
-                way, and the next action.
-              </p>
+              <p class="step-num">Schedule</p>
+              <h3>Put the first action on the calendar</h3>
+              <p>Give the action a date, a time, and a place. Set a review date too.</p>
             </article>
             <article class="step">
-              <p class="step-num">Final check-in</p>
-              <h3>A progress review and next steps</h3>
-              <p>
-                The last check-in looks at what moved and what you want to do
-                next.
-              </p>
+              <p class="step-num">Review</p>
+              <h3>Decide what to keep, change, or pause</h3>
+              <p>Use the weekly pages and the month-end review to choose the next step.</p>
             </article>
           </div>
-          <aside class="example-plan" aria-label="Example game plan">
-            <p class="step-num">Example</p>
-            <h3>Example game plan</h3>
-            <p class="example-note">An illustration, not your assignment.</p>
-            <div class="example-grid">
-              <p>
-                <strong>The bigger goal</strong>
-                “I’ve been talking about writing a book.”
-              </p>
-              <p>
-                <strong>The four-week milestone</strong>
-                “Finish a rough draft of chapter one.”
-              </p>
-              <p>
-                <strong>The first move</strong>
-                “Outline the chapter and schedule two writing sessions this week.”
-              </p>
-            </div>
-          </aside>
         </div>
       </section>
 
@@ -886,28 +883,85 @@
                 working through uncertainty, and following through after the
                 initial excitement wears off.
               </p>
-              <h3 class="bio-subhead">What I bring to our work together</h3>
+              <h3 class="bio-subhead">Why I made these files</h3>
               <p>
                 My marketing work has taught me to ask useful questions, break
                 big goals into practical steps, and adjust a plan when something
                 gets in the way.
               </p>
               <p>
-                Friends and family also come to me to talk through decisions and
-                what they want to do next.
+                Faith is part of how I make decisions. I pray for strength and
+                help. The guide leaves room for that if faith is part of your
+                life. The practical questions are available either way.
               </p>
               <p>
-                Purpose Over Comfort brings that practical experience and personal
-                encouragement together. Your dream will look different from mine.
+                Your goal will look different from mine. These files are meant
+                to help you name what matters, examine what is in the way, and
+                choose a next step you can date.
               </p>
-              <p>
-                I want to help you clarify what matters to you, choose a
-                meaningful next step, and build a plan you can act on—with
-                someone checking in as you follow through.
-              </p>
-              <a class="btn btn-primary bio-cta" id="bio-cta" href="#apply" data-track="apply-click">
-                Apply for private mentorship
+              <a class="btn btn-primary checkout-cta bio-cta" id="bio-cta" href="#buy" data-track="checkout-click">
+                Get the guide and workbook
               </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">Questions</p>
+          <h2>Before you buy</h2>
+          <ul class="faq-list">
+            <li>
+              <strong>What do I receive?</strong>
+              <span>The 10-page guide, Your Next Move, and the 22-page 30-Day Action Workbook.</span>
+            </li>
+            <li>
+              <strong>How are the files delivered?</strong>
+              <span>After checkout, SamCart delivers the guide and workbook. This page shows preview images of those files.</span>
+            </li>
+            <li>
+              <strong>Can I fill the workbook on a screen?</strong>
+              <span>Yes. Use a PDF reader that supports forms. Save a copy with your name before you begin, then save after each exercise.</span>
+            </li>
+            <li>
+              <strong>Can I print it?</strong>
+              <span>Yes. The workbook can be filled on screen or printed and completed by hand. Check that long answers are visible before printing.</span>
+            </li>
+            <li>
+              <strong>Are future updates included?</strong>
+              <span>Yes. A one-time purchase includes future updates to these guide and workbook files.</span>
+            </li>
+            <li>
+              <strong>Is private mentorship included?</strong>
+              <span>No. Mentorship is a separate paid offer. The application is below, and applying is free.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="buy" style="padding-top: 0">
+        <div class="wrap">
+          <p class="eyebrow">The files</p>
+          <h2>Get Your Next Move.</h2>
+          <div class="buy-card">
+            <p class="offer-price">$39 one time</p>
+            <p class="section-lead">
+              The guide and workbook, plus future updates to these files. Use
+              them to choose one goal and plan the next 30 days.
+            </p>
+            <p class="checkout-status" id="checkout-status">
+              Checkout is not connected yet. Orders cannot be accepted until the
+              SamCart link is added.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary checkout-cta"
+                id="buy-cta"
+                href="#buy"
+                data-track="checkout-click"
+                >Get the guide and workbook</a
+              >
             </div>
           </div>
         </div>
@@ -915,15 +969,13 @@
 
       <section class="section" id="apply" style="padding-top: 0">
         <div class="wrap">
-          <p class="eyebrow">Application</p>
-          <h2 id="apply-title">Tell me what you want to pursue.</h2>
+          <p class="eyebrow">Private mentorship</p>
+          <h2 id="apply-title">Want to work through the goal with me?</h2>
           <div class="form-card">
             <p class="fine" id="apply-next">
-              I’d love to hear about the goal you keep coming back to and what’s
-              been getting in the way. This is an application for paid,
-              four-week private mentorship. Applying is free. I’ll review your
-              answers and email you about whether we’re a fit, including pricing
-              and next steps.
+              Private mentorship is a separate paid offer from the guide and
+              workbook. Applying is free. I’ll review your answers and email you
+              about whether we’re a fit, including pricing and next steps.
             </p>
             <p class="status" id="application-status" role="status">
               Applications opening soon. These are the questions. There’s
@@ -978,7 +1030,7 @@
               <textarea id="four_weeks" name="four_weeks" required disabled></textarea>
               <p class="field-error" id="error-four_weeks"></p>
 
-              <button class="btn btn-primary submit" id="submit-button" type="submit" data-track="apply-click" disabled>
+              <button class="btn btn-secondary submit" id="submit-button" type="submit" data-track="apply-click" disabled>
                 Apply for private mentorship
               </button>
               </div>
@@ -1005,8 +1057,8 @@
       </div>
     </footer>
 
-    <a class="btn btn-primary sticky-apply" id="sticky-apply" href="#apply" data-track="apply-click" hidden>
-      Apply for private mentorship
+    <a class="btn btn-primary sticky-buy checkout-cta" id="sticky-buy" href="#buy" data-track="checkout-click" hidden>
+      Get the guide and workbook
     </a>
 
     <script>
@@ -1014,6 +1066,11 @@
         // Private mentorship form only. Do not point this at the newsletter
         // (mjgzzjgz) or media-kit (xqejjdpv) Formspree forms.
         var APPLICATION_ENDPOINT = "https://formspree.io/f/xgakwvvo";
+        // Paste the OmegaGreed SamCart checkout URL here. Leave empty until
+        // the real product link exists. Do not use a Think Media checkout.
+        var SAMCART_CHECKOUT_URL = "";
+        // Set this to the Plausible site domain after the site exists.
+        // Leave empty until then. Do not invent a domain.
         var PLAUSIBLE_DOMAIN = "";
 
         var isLocal =
@@ -1049,7 +1106,7 @@
           script.src = "https://plausible.io/js/script.manual.js";
           script.onload = function () {
             window.plausible("pageview", {
-              u: location.origin + location.pathname,
+              u: location.origin + location.pathname + location.search,
             });
           };
           document.head.appendChild(script);
@@ -1100,6 +1157,36 @@
           });
         }
 
+        function checkoutHref() {
+          if (!SAMCART_CHECKOUT_URL) return "#buy";
+          try {
+            var url = new URL(SAMCART_CHECKOUT_URL);
+            var data = attribution();
+            ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function (name) {
+              if (data[name] && data[name] !== "unknown") url.searchParams.set(name, data[name]);
+            });
+            return url.toString();
+          } catch (error) {
+            return "#buy";
+          }
+        }
+
+        function syncCheckout() {
+          var href = checkoutHref();
+          var ready = Boolean(SAMCART_CHECKOUT_URL) && href !== "#buy";
+          document.querySelectorAll(".checkout-cta").forEach(function (el) {
+            el.setAttribute("href", href);
+            if (ready) {
+              el.setAttribute("rel", "noopener noreferrer");
+            } else {
+              el.removeAttribute("rel");
+            }
+          });
+          document.querySelectorAll(".checkout-status").forEach(function (el) {
+            el.hidden = ready;
+          });
+        }
+
         function setFieldError(name, message) {
           var slot = document.getElementById("error-" + name);
           if (slot) slot.textContent = message || "";
@@ -1133,9 +1220,7 @@
 
         function openApplications() {
           status.hidden = true;
-          document.getElementById("hero-status").hidden = true;
-          document.getElementById("hero-cta").textContent = "Apply for private mentorship";
-          document.getElementById("apply-title").textContent = "Tell me what you want to pursue.";
+          document.getElementById("apply-title").textContent = "Want to work through the goal with me?";
           document.getElementById("apply-next").hidden = false;
           document.getElementById("question-preview").hidden = true;
           document.getElementById("application-fields").hidden = false;
@@ -1146,6 +1231,12 @@
           submitButton.textContent = "Apply for private mentorship";
         }
 
+        document.querySelectorAll("[data-track='checkout-click']").forEach(function (el) {
+          el.addEventListener("click", function () {
+            track("Checkout Click");
+          });
+        });
+
         document.querySelectorAll("[data-track='apply-click']").forEach(function (el) {
           el.addEventListener("click", function () {
             track("Apply Click");
@@ -1153,12 +1244,14 @@
         });
 
         writeAttribution(attribution());
+        syncCheckout();
         loadPlausible();
         if (APPLICATION_ENDPOINT) openApplications();
 
-        var stickyApply = document.getElementById("sticky-apply");
+        var stickyBuy = document.getElementById("sticky-buy");
         var heroCta = document.getElementById("hero-cta");
-        var bioCta = document.getElementById("bio-cta");
+        var buyCta = document.getElementById("buy-cta");
+        var buySection = document.getElementById("buy");
         var applySection = document.getElementById("apply");
         var siteFooter = document.querySelector(".site-footer");
 
@@ -1166,25 +1259,24 @@
           return rect.top < window.innerHeight - 8 && rect.bottom > 72;
         }
 
-        function syncStickyApply() {
+        function syncStickyBuy() {
           var mobile = window.innerWidth < 800;
           var heroGone = heroCta.getBoundingClientRect().bottom <= 8;
-          var bioVisible = onScreen(bioCta.getBoundingClientRect());
+          var buyVisible = onScreen(buySection.getBoundingClientRect()) || onScreen(buyCta.getBoundingClientRect());
           var applyVisible = onScreen(applySection.getBoundingClientRect());
           var footerVisible = siteFooter.getBoundingClientRect().top < window.innerHeight - 4;
-          stickyApply.hidden = !(
+          stickyBuy.hidden = !(
             mobile &&
-            APPLICATION_ENDPOINT &&
             heroGone &&
-            !bioVisible &&
+            !buyVisible &&
             !applyVisible &&
             !footerVisible
           );
         }
 
-        syncStickyApply();
-        window.addEventListener("scroll", syncStickyApply, { passive: true });
-        window.addEventListener("resize", syncStickyApply);
+        syncStickyBuy();
+        window.addEventListener("scroll", syncStickyBuy, { passive: true });
+        window.addEventListener("resize", syncStickyBuy);
 
         form.addEventListener("submit", function (event) {
           event.preventDefault();

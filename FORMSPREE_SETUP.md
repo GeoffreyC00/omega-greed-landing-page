@@ -42,7 +42,7 @@ For **media kit** form (`xqejjdpv`):
 
 Do not reuse `mjgzzjgz` or `xqejjdpv`. Those forms are the newsletter and partnership inbox.
 
-The page confirms success only when that endpoint returns a success response. `PLAUSIBLE_DOMAIN` stays empty until a Plausible site exists. The notification inbox is set in the Formspree dashboard for this form.
+The page confirms success only when that endpoint returns a success response. Mentorship stays a secondary offer on the sales page. `PLAUSIBLE_DOMAIN` stays empty until a Plausible site exists. `SAMCART_CHECKOUT_URL` stays empty until the OmegaGreed SamCart checkout link exists. The notification inbox is set in the Formspree dashboard for this form.
 
 ## Free plan limits
 
