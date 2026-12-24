@@ -535,6 +535,7 @@
         }
       }
     </style>
+    <script src="../assets/ga4.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -889,6 +890,16 @@
         var applicationCounted = false;
 
         function track(name) {
+          var gaEvents = {
+            "Checkout Click": "checkout_click",
+            "Checkout Fallback Click": "checkout_fallback_click",
+            "Apply Click": "mentorship_apply_click",
+            Application: "generate_lead",
+          };
+          var gaEvent = gaEvents[name];
+          if (gaEvent && typeof window.gtag === "function") {
+            window.gtag("event", gaEvent);
+          }
           if (!PLAUSIBLE_DOMAIN || typeof window.plausible !== "function") return;
           window.plausible(name);
         }
